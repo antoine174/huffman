@@ -1,5 +1,5 @@
+package model;
 import java.util.Arrays;
-
 public class Symbol {
     private final byte[] bytes;
 

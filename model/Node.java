@@ -1,3 +1,4 @@
+package model;
 public class Node implements Comparable<Node> {
     private final Symbol symbol;
     private final long frequency;

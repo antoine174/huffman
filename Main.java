@@ -1,3 +1,6 @@
+import compress.HuffmanCompressor;
+import decompress.HuffmanDecompressor;
+
 public class Main {
     public static void main(String[] args) {
         if (args.length < 2) {
@@ -14,11 +17,11 @@ public class Main {
                 return;
             }
             int bytesPerSymbol = Integer.parseInt(args[2]);
-            Huffman huffman = new Huffman(inputFilePath, bytesPerSymbol);
-            huffman.compress();
+            HuffmanCompressor compressor = new HuffmanCompressor(inputFilePath, bytesPerSymbol);
+            compressor.compress();
         } else if (mode.equals("d")) {
-            Huffman huffman = new Huffman(inputFilePath);
-            huffman.decompress();
+            HuffmanDecompressor decompressor = new HuffmanDecompressor(inputFilePath);
+            decompressor.decompress();
         } else {
             System.out.println("Invalid mode: " + mode + ". Use 'c' or 'd'.");
         }
